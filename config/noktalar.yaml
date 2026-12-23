@@ -1,0 +1,11 @@
+/**:
+  ros__parameters:
+    use_sim_time: true
+    # Baslangic konumu [x, y, yaw (radyan)] - harita (map) cercevesinde
+    baslangic: [0.0, 0.0, 0.0]
+    # Engellerden ve duvarlardan en az 0.65m guvenli mesafede secilmis 5 hedef nokta [x, y, yaw]
+    nokta_1: [1.45, -1.28, 0.0]
+    nokta_2: [3.80, -0.03, 1.57]
+    nokta_3: [3.80, 1.12, 2.35]
+    nokta_4: [2.00, 2.42, 3.14]
+    nokta_5: [0.25, 1.17, -1.57]
